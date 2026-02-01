@@ -1,0 +1,225 @@
+.canvas {
+  flex: 1;
+  min-width: 0;
+  padding: 24px;
+  background: var(--canvas-bg, #cbd5e1);
+  overflow: auto;
+}
+
+.dropZone {
+  min-height: 28px;
+  margin: 6px 0;
+  padding: 10px 12px;
+  border: 2px dashed var(--border, #64748b);
+  border-radius: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--muted, #64748b);
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+}
+
+.layoutButtons {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.layoutBtn {
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 6px;
+  border: 1px solid var(--border, #64748b);
+  background: var(--btn-bg, #334155);
+  color: var(--btn-text, #e2e8f0);
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.layoutBtn:hover {
+  background: var(--accent, #2563eb);
+  border-color: var(--accent, #2563eb);
+  color: #fff;
+}
+
+.dropZone:hover,
+.dropZone.dragOver {
+  border-color: var(--accent, #2563eb);
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--accent, #2563eb);
+}
+
+.dropZoneSmall {
+  min-height: 24px;
+  margin: 4px 0;
+  padding: 4px;
+  border: 2px dashed transparent;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: var(--muted, #64748b);
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+}
+
+.dropZoneSmall:hover,
+.dropZoneSmall.dragOver {
+  border-color: var(--accent, #2563eb);
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--accent, #2563eb);
+}
+
+.overlayDraggable {
+  cursor: grab;
+  user-select: none;
+}
+.overlayDraggable:active {
+  cursor: grabbing;
+}
+
+.dropZoneLast {
+  min-height: 60px;
+  margin-top: 16px;
+  padding: 12px;
+  border: 2px dashed var(--border, #64748b);
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: var(--muted, #64748b);
+  font-size: 13px;
+}
+
+.columnsRow {
+  display: grid;
+  gap: 12px;
+}
+
+.columnCell {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.columnPlaceholder {
+  padding: 16px;
+  background: var(--block-bg, #f8fafc);
+  border: 2px dashed var(--border, #e2e8f0);
+  border-radius: 6px;
+  font-size: 12px;
+  color: var(--muted, #94a3b8);
+  text-align: center;
+}
+
+.dropZoneLast:hover,
+.dropZoneLast.dragOver {
+  border-color: var(--accent, #2563eb);
+  color: var(--accent, #2563eb);
+  background: rgba(37, 99, 235, 0.08);
+}
+
+.sectionWrap {
+  margin-bottom: 8px;
+}
+
+.section {
+  background: var(--section-bg, #ffffff);
+  border-radius: 8px;
+  padding: 12px;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.section.selected {
+  border-color: var(--accent, #2563eb);
+  box-shadow: 0 0 0 1px var(--accent, #2563eb);
+}
+
+.sectionLabel {
+  font-size: 11px;
+  color: var(--muted, #64748b);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.blockRow {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.block {
+  padding: 10px 12px;
+  background: var(--block-bg, #f8fafc);
+  border-radius: 6px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.block.selected {
+  border-color: var(--accent, #2563eb);
+  background: rgba(37, 99, 235, 0.06);
+}
+
+.blockPreview {
+  color: var(--text, #334155);
+}
+
+.dropZoneWithMenu {
+  position: relative;
+}
+
+.addMenu {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  margin-top: 4px;
+  z-index: 10;
+  min-width: 140px;
+  padding: 8px;
+  background: var(--panel-bg, #1e293b);
+  border: 1px solid var(--border, #334155);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.addMenuTitle {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted, #64748b);
+  margin-bottom: 8px;
+  padding: 0 4px;
+}
+
+.addMenuBtn {
+  display: block;
+  width: 100%;
+  padding: 8px 12px;
+  margin-bottom: 4px;
+  font-size: 13px;
+  text-align: left;
+  background: var(--block-bg, #334155);
+  color: var(--panel-text, #e2e8f0);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.addMenuBtn:last-child {
+  margin-bottom: 0;
+}
+
+.addMenuBtn:hover {
+  background: var(--block-hover, #475569);
+}

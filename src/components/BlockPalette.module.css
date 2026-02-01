@@ -1,0 +1,52 @@
+.palette {
+  width: 180px;
+  padding: 16px;
+  background: var(--panel-bg, #1e293b);
+  color: var(--panel-text, #e2e8f0);
+  border-right: 1px solid var(--border, #334155);
+}
+
+.title {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.hint {
+  margin: 0 0 12px 0;
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.layoutGroup,
+.contentGroup {
+  margin-bottom: 16px;
+}
+
+.groupLabel {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted, #94a3b8);
+  margin-bottom: 8px;
+}
+
+.block {
+  padding: 10px 12px;
+  margin-bottom: 6px;
+  background: var(--block-bg, #334155);
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: grab;
+  user-select: none;
+}
+
+.block:active {
+  cursor: grabbing;
+}
+
+.block:hover {
+  background: var(--block-hover, #475569);
+}

@@ -1,0 +1,57 @@
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 20px;
+  background: var(--header-bg, #0f172a);
+  border-bottom: 1px solid var(--border, #334155);
+  flex-wrap: wrap;
+}
+
+.viewToggle {
+  display: flex;
+  gap: 4px;
+}
+
+.viewLabel {
+  font-size: 12px;
+  margin-right: 8px;
+  opacity: 0.8;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 8px 14px;
+  font-size: 13px;
+  background: var(--btn-bg, #334155);
+  color: var(--btn-text, #e2e8f0);
+  border: 1px solid var(--border, #475569);
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: var(--btn-hover, #475569);
+}
+
+.btnActive {
+  padding: 8px 14px;
+  font-size: 13px;
+  background: var(--accent, #2563eb);
+  color: #fff;
+  border: 1px solid var(--accent, #2563eb);
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btnActive:hover {
+  opacity: 0.95;
+}

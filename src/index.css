@@ -1,0 +1,36 @@
+:root {
+  --bg: #0f172a;
+  --text: #e2e8f0;
+  --panel-bg: #1e293b;
+  --panel-text: #e2e8f0;
+  --border: #334155;
+  --block-bg: #334155;
+  --block-hover: #475569;
+  --canvas-bg: #cbd5e1;
+  --section-bg: #ffffff;
+  --accent: #2563eb;
+  --muted: #64748b;
+  --header-bg: #0f172a;
+  --btn-bg: #334155;
+  --btn-text: #e2e8f0;
+  --btn-hover: #475569;
+  --input-bg: #0f172a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
